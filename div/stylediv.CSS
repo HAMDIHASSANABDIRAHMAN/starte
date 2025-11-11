@@ -1,0 +1,164 @@
+*{
+margin: 0px;
+padding: 0px;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+}
+.header ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.liste{
+    display: flex;
+}
+.hero{
+    display: flex;
+
+    color: white;
+    background-color: rgb(40, 32, 189);
+}
+.hero button{
+    background-color: rgb(23, 206, 206);
+    color: aliceblue; 
+    width: 100px;
+    height: 30px; 
+    border: none;
+    margin: 20px;
+}
+
+.text{
+width: 50%;
+padding: 20px;
+
+}
+.imge{
+    width: 50%;
+
+}
+.imge img{
+    width: 100%;
+    height: 500px;
+}
+.continer{ 
+    margin-left: 50px;
+    margin-top: 5%;
+}
+.continer h2{
+    width: 500px;
+    font-size: 30px;
+    color: #16195e;
+    margin-left: ;
+
+}
+.box{
+    display: flex;
+    margin-left: 30px;
+    gap: 60px;
+}
+.box1{
+    margin-top: 20px;
+}
+.box1 i{
+    font-size: 40px;
+    display: flex;
+    margin-top: 30px;
+}
+.box1 h{
+    font-size: 20px;
+}
+.bod{
+    margin-top: 30px;
+    margin-left: 30px;
+    gap: 20px;
+    width: 50%;
+    padding: 30px;
+   
+}
+.bod h1{
+    color: rgb(59, 139, 113);
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.bod p{
+    color: rgb(80, 87, 51);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+ .image  img{
+width: 500px;
+
+}
+.image {
+    width: 50%;
+}
+.all{
+    display: flex;
+    margin-top: 50px;
+}
+.red{
+    display: flex;
+    width: 50%;
+    padding: 20px;
+    margin-top: 30px;
+}
+.img1{
+    width: 50%;
+}
+.no{
+    width: 200px;
+}
+
+.h1{
+    background-color: rgb(13, 13, 118);
+    color: white;
+    margin-top: 20px;
+    height: 100%;
+    text-align: center;
+    padding-top: 80px;
+}
+.h1 button{
+    background-color: green;
+    color: white;
+    border: none;
+}
+.footer{
+    height: 300px;
+    background-color: #16195e;
+    color: white;
+    margin-top: 50px;
+}
+.top{
+    display: flex;
+    justify-content: space-around;
+
+}
+.left1{
+    padding-top: 30px;
+}
+.left1 ul{
+    list-style: none;
+}
+.left1 input{
+    background-color: black;
+    color: white;
+    width: 200px;
+    height: 20px;
+    margin-top: 30px;
+}
+.righ1{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 300px;
+    margin: 10px;
+}
+.righ1 h1{
+    padding-left: 50px;
+}
+.icon{
+    margin-right: 80px;
+    font-size: 20px;
+    margin-top: 20px;
+}

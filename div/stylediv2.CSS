@@ -1,0 +1,63 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.firste h1{
+    color: blue;
+}
+.firste p{
+    color: rgba(58, 58, 57, 0.811);
+}
+.firste{
+    margin-top: 20px;
+    margin-left: 80px;
+}
+.home button{
+    background-color: rgb(67, 67, 250);
+    color: white;
+    border: none;
+}
+.all{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+}
+.all ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    justify-content: space-between;
+}
+.page{
+    background-color: blue;
+    color: white;
+    margin-left: 20px;
+    display: flex;
+}
+.di h1{
+    color: blue;
+
+}
+.di {
+    display: flex;
+    margin-top: 30px;
+    list-style: none;
+    justify-content: space-between;
+    gap: 20px;
+}
+.di p{
+    display: flex;
+    width: 50%;
+}
+.h1{
+    background-color: rgb(13, 13, 118);
+    color: white;
+    margin-top: 30px;
+    width: 500px;
+    height: 200px;
+}
+.h1 button{
+    background-color: green;
+    color: white;
+    border: none;
+}
